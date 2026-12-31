@@ -1,0 +1,465 @@
+{
+ "titulo": "La foto del yeti, en corto",
+ "fps": 24,
+ "ancho_mundo": 3300,
+ "nieve": 90,
+ "foto_en_mano": "en_mano",
+ "sonido_pasos": [
+  "sonidos/paso_1.wav",
+  "sonidos/paso_2.wav",
+  "sonidos/paso_3.wav",
+  "sonidos/paso_4.wav"
+ ],
+ "volumen_pasos": -19,
+ "sonido_viento": "sonidos/viento.wav",
+ "musica": false,
+ "decorado": [
+  {
+   "imagen": "dibujos/GG_LEJOS.png",
+   "factor": 0.22
+  },
+  {
+   "imagen": "dibujos/GG_ARBOL.png",
+   "factor": 0.5,
+   "x": 1040,
+   "y": 500,
+   "ancho": 260
+  },
+  {
+   "imagen": "dibujos/GG_ARBOL.png",
+   "factor": 0.5,
+   "x": 2560,
+   "y": 480,
+   "ancho": 330,
+   "espejo": true
+  },
+  {
+   "imagen": "dibujos/GX_SUELO.png",
+   "factor": 1,
+   "suelo": true,
+   "ancho": 3340,
+   "y": 560
+  },
+  {
+   "imagen": "dibujos/GG_ARBOL.png",
+   "factor": 0.92,
+   "sombra": true,
+   "x": 1090,
+   "y": 440,
+   "ancho": 560
+  },
+  {
+   "imagen": "dibujos/GG_ARBOL.png",
+   "factor": 0.92,
+   "sombra": true,
+   "x": 2900,
+   "y": 420,
+   "ancho": 620,
+   "espejo": true
+  },
+  {
+   "imagen": "dibujos/GG_MATA.png",
+   "factor": 1.5,
+   "x": 700,
+   "y": 1085,
+   "ancho": 640,
+   "desenfoque": 5
+  },
+  {
+   "imagen": "dibujos/GG_MATA.png",
+   "factor": 1.5,
+   "x": 2560,
+   "y": 1050,
+   "ancho": 720,
+   "desenfoque": 5,
+   "espejo": true
+  }
+ ],
+ "personajes": {
+  "tila": {
+   "archivo": "personajes/tila.json",
+   "x": 1300,
+   "suelo": 965,
+   "alto": 560,
+   "pose": "salgo",
+   "mira": "bolo",
+   "animo": "normal",
+   "voz_piper": {
+    "modelo": "es_ES-sharvard-medium",
+    "hablante": 1
+   }
+  },
+  "bolo": {
+   "archivo": "personajes/bolo.json",
+   "x": 2330,
+   "suelo": 945,
+   "alto": 800,
+   "pose": "asoma",
+   "mira": "tila",
+   "animo": "duda",
+   "voz_piper": {
+    "modelo": "es_ES-davefx-medium"
+   }
+  }
+ },
+ "encuadres": {
+  "cielo": [
+   1180,
+   380,
+   1300
+  ],
+  "andando": [
+   1200,
+   680,
+   1420
+  ],
+  "tila_para": [
+   1530,
+   680,
+   1040
+  ],
+  "dos": [
+   1960,
+   540,
+   1720
+  ],
+  "dos_cerca": [
+   1960,
+   545,
+   1560
+  ],
+  "tila": [
+   1440,
+   650,
+   1010
+  ],
+  "tila_foto": [
+   1690,
+   610,
+   1080
+  ],
+  "tila_cara": [
+   1430,
+   615,
+   880
+  ],
+  "la_foto": [
+   1740,
+   450,
+   640
+  ],
+  "bolo": [
+   2200,
+   440,
+   1320
+  ],
+  "bolo_salta": [
+   2440,
+   415,
+   1270
+  ],
+  "bolo_grito": [
+   2425,
+   340,
+   1210
+  ],
+  "bolo_cara": [
+   2130,
+   325,
+   1220
+  ],
+  "visor": [
+   2330,
+   500,
+   1500
+  ],
+  "visor_cerca": [
+   2320,
+   330,
+   980
+  ],
+  "bolo_sale": [
+   2235,
+   385,
+   1440
+  ]
+ },
+ "fotos": {
+  "en_mano": {
+   "de": "bolo",
+   "pose": "eleg",
+   "encuadre": [
+    2325,
+    262,
+    470
+   ],
+   "boca": "sonrisa",
+   "cierre": 0,
+   "mirada": [
+    -0.3,
+    0
+   ],
+   "animo": "orgullo"
+  }
+ },
+ "planos": [
+  {
+   "id": "salta",
+   "habla": "bolo",
+   "voz": "06",
+   "volumen": 3.5,
+   "texto": "¡Pero si salgo con los ojos cerrados!",
+   "camara": "bolo",
+   "antes": 0.95,
+   "despues": 0.1,
+   "mueve": [
+    {
+     "mueve": "acercar",
+     "fuerza": 0.05,
+     "tarda": 0.8
+    },
+    {
+     "mueve": "golpe",
+     "t": 0.88,
+     "hacia": "bolo_cara"
+    },
+    {
+     "mueve": "temblor",
+     "t": 0.92,
+     "fuerza": 22
+    },
+    {
+     "mueve": "alejar",
+     "t": 2.2,
+     "tarda": 0.5,
+     "hacia": "bolo"
+    }
+   ],
+   "acciones": [
+    {
+     "quien": "bolo",
+     "t": 0.3,
+     "animo": "susto"
+    },
+    {
+     "quien": "bolo",
+     "t": 0.54,
+     "pose": "p1"
+    },
+    {
+     "quien": "bolo",
+     "t": 0.56,
+     "estira": -0.09
+    },
+    {
+     "quien": "bolo",
+     "t": 0.6,
+     "animo": "furia"
+    },
+    {
+     "quien": "bolo",
+     "t": 0.8,
+     "pose": "grito"
+    },
+    {
+     "quien": "bolo",
+     "t": 0.88,
+     "estira": 0.1
+    },
+    {
+     "quien": "bolo",
+     "t": 0.88,
+     "animo": "grito"
+    },
+    {
+     "quien": "bolo",
+     "t": 1.55,
+     "estira": 0.03
+    },
+    {
+     "quien": "bolo",
+     "t": 2.35,
+     "estira": 0
+    },
+    {
+     "quien": "bolo",
+     "t": 2.35,
+     "animo": "furia"
+    },
+    {
+     "quien": "bolo",
+     "t": 2.4,
+     "pose": "base"
+    },
+    {
+     "quien": "bolo",
+     "t": 2.4,
+     "mira": "tila"
+    }
+   ],
+   "rotulos": [
+    {
+     "t": 0.9,
+     "dura": 0.95,
+     "texto": "¡ZAS!",
+     "x": 400,
+     "y": 820,
+     "giro": 10
+    }
+   ]
+  },
+  {
+   "id": "salgo",
+   "frio": 0.6,
+   "habla": "tila",
+   "voz": "07",
+   "texto": "¿Salgo?",
+   "camara": "tila",
+   "antes": 0.55,
+   "despues": 0.25,
+   "mueve": {
+    "mueve": "acercar",
+    "hacia": "tila_cara"
+   },
+   "acciones": [
+    {
+     "quien": "tila",
+     "t": 0.0,
+     "mira": "abajo"
+    },
+    {
+     "quien": "tila",
+     "t": 0.4,
+     "mira": "bolo"
+    },
+    {
+     "quien": "tila",
+     "t": 0.5,
+     "animo": "sospecha"
+    },
+    {
+     "quien": "tila",
+     "t": 0.7,
+     "cabeza": 6
+    },
+    {
+     "quien": "tila",
+     "t": 0.7,
+     "cuerpo": 0.02
+    }
+   ]
+  },
+  {
+   "id": "sale",
+   "habla": "bolo",
+   "voz": "08",
+   "volumen": -1.5,
+   "texto": "Sale. Él. Que sale él.",
+   "bocadillo": {
+    "lado": -1,
+    "trozos": [
+     [
+      0.15,
+      "Sale."
+     ],
+     [
+      0.85,
+      "Él."
+     ],
+     [
+      1.65,
+      "Que sale él."
+     ]
+    ]
+   },
+   "camara": "bolo_sale",
+   "antes": 1.0,
+   "despues": 0.45,
+   "mueve": [
+    {
+     "mueve": "vertigo",
+     "t": 0.1,
+     "tarda": 1.2,
+     "fuerza": 0.75
+    },
+    {
+     "mueve": "acercar",
+     "t": 0.2,
+     "fuerza": 0.12
+    }
+   ],
+   "acciones": [
+    {
+     "quien": "bolo",
+     "t": 0.0,
+     "animo": "susto"
+    },
+    {
+     "quien": "bolo",
+     "t": 0.3,
+     "pose": "disim"
+    },
+    {
+     "quien": "bolo",
+     "t": 0.4,
+     "mira": "izquierda"
+    },
+    {
+     "quien": "bolo",
+     "t": 0.7,
+     "mira": "derecha"
+    },
+    {
+     "quien": "bolo",
+     "t": 0.75,
+     "animo": "culpa"
+    },
+    {
+     "quien": "bolo",
+     "t": 1.0,
+     "mira": "tila"
+    },
+    {
+     "quien": "bolo",
+     "t": 1.6,
+     "mira": "derecha"
+    },
+    {
+     "quien": "bolo",
+     "t": 1.85,
+     "pose": "senala"
+    },
+    {
+     "quien": "bolo",
+     "t": 2.6,
+     "mira": "tila"
+    }
+   ],
+   "rotulos": [
+    {
+     "t": 0.3,
+     "dura": 0.75,
+     "texto": "¡GLUPS!",
+     "x": 400,
+     "y": 360,
+     "giro": 9,
+     "color": [
+      120,
+      215,
+      235
+     ],
+     "tamano": 190
+    }
+   ],
+   "avisos": [
+    {
+     "t": 2.0,
+     "dura": 1.7,
+     "texto": "VERGÜENZA\n+50",
+     "x": 300,
+     "y": 170
+    }
+   ]
+  }
+ ]
+}

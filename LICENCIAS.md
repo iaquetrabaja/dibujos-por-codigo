@@ -21,7 +21,7 @@ El modelo no está en este repositorio. Si lo usas tú, lee su licencia.
 
 ## De dónde salen las voces
 
-Las del ejemplo y las de la muestra de la portada están hechas con Piper, con las dos voces de abajo.
+Las del ejemplo están hechas con Piper, con las dos voces de abajo. Las que se oyen en los vídeos de `muestras/` son de un servicio de pago: no entran en la licencia CC BY y no se pueden sacar de ahí para otra cosa.
 
 La orden `voces` usa las mismas:
 

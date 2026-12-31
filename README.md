@@ -1,10 +1,58 @@
 # Dibujos animados por código
 
-![La foto del yeti](ejemplos/yeti/muestra.gif)
-
 Haz una escena de dibujos animados en tu ordenador con Python. Cada personaje es un dibujo suelto; el código le pone ojos y boca, le hace hablar, mirar, andar y cambiar de postura. El guion es un archivo de texto.
 
 No usa ningún modelo de generación de vídeo, ni tarjeta gráfica, ni claves.
+
+## Los ejemplos
+
+Pulsa en cualquiera para ver el vídeo con sonido. Debajo tienes la orden que lo hace en tu PC, una vez [instalado](#pruébalo).
+
+### 1. El minuto del yeti
+
+[![La foto del yeti](ejemplos/yeti/muestra.gif)](muestras/yeti.mp4)
+
+[Ver con sonido](muestras/yeti.mp4) · [El guion](ejemplos/yeti/escena.json)
+
+```
+python anima.py video ejemplos/yeti/escena.json
+```
+
+### 2. La misma escena en seis estilos
+
+<table>
+<tr>
+<td align="center"><a href="muestras/papel.mp4"><img src="muestras/papel.gif" width="260" alt="Papel"></a><br><b>Papel</b><br><a href="muestras/papel.mp4">Ver con sonido</a></td>
+<td align="center"><a href="muestras/tebeo.mp4"><img src="muestras/tebeo.gif" width="260" alt="Tebeo"></a><br><b>Tebeo</b><br><a href="muestras/tebeo.mp4">Ver con sonido</a></td>
+<td align="center"><a href="muestras/sombras.mp4"><img src="muestras/sombras.gif" width="260" alt="Sombras chinas"></a><br><b>Sombras chinas</b><br><a href="muestras/sombras.mp4">Ver con sonido</a></td>
+</tr>
+<tr>
+<td align="center"><a href="muestras/pixel.mp4"><img src="muestras/pixel.gif" width="260" alt="Videojuego antiguo"></a><br><b>Videojuego antiguo</b><br><a href="muestras/pixel.mp4">Ver con sonido</a></td>
+<td align="center"><a href="muestras/acuarela.mp4"><img src="muestras/acuarela.gif" width="260" alt="Acuarela"></a><br><b>Acuarela</b><br><a href="muestras/acuarela.mp4">Ver con sonido</a></td>
+<td align="center"><a href="muestras/bordado.mp4"><img src="muestras/bordado.gif" width="260" alt="Bordado"></a><br><b>Bordado</b><br><a href="muestras/bordado.mp4">Ver con sonido</a></td>
+</tr>
+</table>
+
+Cambia la última palabra por `papel`, `tebeo`, `sombras`, `pixel`, `acuarela` o `bordado`. Usan [un guion corto](ejemplos/yeti/corta.json), de 8 segundos:
+
+```
+python anima.py video ejemplos/yeti/corta.json --estilo papel
+```
+
+### 3. En 3D
+
+[![La escena en 3D](muestras/3d.gif)](muestras/3d.mp4)
+
+[Ver con sonido](muestras/3d.mp4) · [El guion](estilo-3d/escena.json) · [Cómo se usa](estilo-3d/README.md)
+
+```
+pip install playwright
+playwright install chromium
+cd estilo-3d
+python anima3d.py escena.json
+```
+
+Las voces de estos vídeos son de pago. Al hacerlos tú suenan las gratuitas, que vienen incluidas, así que cambian la voz y algún tiempo.
 
 ## Pruébalo
 
@@ -50,8 +98,10 @@ munecos/                 el motor
   remate.py                visor de cámara y portada de revista
   sonido.py                efectos, música y mezcla
   escena.py                lee el guion y dibuja cada instante
+muestras/                los vídeos de arriba
 ejemplos/yeti/
   escena.json              el guion: planos, frases y acciones
+  corta.json               8 segundos, para probar rápido
   personajes/*.json        las medidas de cada muñeco
   dibujos/*.png            los dibujos
   voces/*.wav              las frases
