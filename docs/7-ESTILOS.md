@@ -17,6 +17,19 @@ python anima.py video mi-escena/escena.json --estilo papel
 
 Funcionan sin tarjeta gráfica. La primera vez tardan más, porque preparan los dibujos: alrededor de un minuto para una foto y unos cinco para el vídeo entero. Lo guardan en la carpeta temporal del sistema, en `munecos-estilos`; puedes borrarla cuando quieras. Usan la cámara plana, así que `subir`, `bajar`, `grua` y `girar` no hacen nada con ellos.
 
+## Cuánto tardan
+
+Un vídeo de 8,6 segundos a 1920x1080, con los dibujos ya preparados. Está medido con cuatro hilos, sin tarjeta gráfica y con otros programas en marcha, así que tómalo como orientación.
+
+| Estilo | El vídeo de 8,6 segundos |
+|---|---|
+| `pixel` | algo más de 1 minuto |
+| `bordado` | 10 minutos |
+| `acuarela` | 11 minutos |
+| `papel` | 12 minutos |
+| `tebeo` | 14 minutos |
+| `sombras` | 14 minutos |
+
 Mira antes un fotograma suelto:
 
 ```
