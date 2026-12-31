@@ -1,0 +1,335 @@
+{
+ "titulo": "La foto del yeti, en 3D",
+ "fps": 24,
+ "personajes": {
+  "tila": {
+   "archivo": "tila",
+   "x": -0.52,
+   "z": 0.12,
+   "giro": 1.22,
+   "pose": "anda",
+   "mira": "lejos",
+   "animo": "alegre",
+   "peso": 1,
+   "pisa": [0.12],
+   "huella": [0.075, 0.15, 0.055]
+  },
+  "bolo": {
+   "archivo": "bolo",
+   "x": 0.92,
+   "z": -0.02,
+   "giro": -0.62,
+   "pose": "silba",
+   "mira": "arriba",
+   "animo": "alegre",
+   "peso": 3,
+   "pisa": [0.28],
+   "huella": [0.17, 0.26, 0.075]
+  }
+ },
+ "foto": {
+  "quien": "bolo",
+  "animo": "alegre",
+  "boca": "I",
+  "cierre": 1,
+  "cabeza": [0.02, 0.05, 0.13]
+ },
+ "encuadres": {
+  "grito": {
+   "a": "bolo.cara",
+   "mueve": [0, -0.11, 0],
+   "lado": -56,
+   "sube": -7,
+   "lejos": 2.7,
+   "lente": 31
+  },
+  "llegada": {
+   "a": "dos",
+   "mueve": [0, -0.05, 0],
+   "lado": -6,
+   "sube": 5,
+   "lejos": 5.6,
+   "lente": 30,
+   "apertura": 0.12
+  },
+  "tila": {
+   "a": "tila.cara",
+   "mueve": [0.1, -0.08, 0],
+   "lado": 38,
+   "sube": 2,
+   "lejos": 2.1,
+   "lente": 30
+  },
+  "bolo_grande": {
+   "a": "bolo.cara",
+   "mueve": [-0.12, -0.1, 0],
+   "lado": -34,
+   "sube": -17,
+   "lejos": 3.0,
+   "lente": 36
+  },
+  "por_delante": {
+   "a": [-0.02, 1.22, 0.1],
+   "lado": -20,
+   "sube": 6,
+   "lejos": 3.4,
+   "lente": 32,
+   "apertura": 0.2
+  },
+  "foto": {"a": "tila.foto", "lado": 74, "sube": 5, "lejos": 0.92, "lente": 26, "apertura": 0.3},
+  "bolo": {
+   "a": "bolo.cara",
+   "mueve": [-0.05, -0.19, 0],
+   "lado": -42,
+   "sube": 3,
+   "lejos": 2.7,
+   "lente": 30
+  },
+  "bolo_cara": {
+   "a": "bolo.cara",
+   "mueve": [-0.03, -0.12, 0],
+   "lado": -38,
+   "sube": 0,
+   "lejos": 2.0,
+   "lente": 26
+  },
+  "tila_cara": {
+   "a": "tila.cara",
+   "mueve": [0.04, -0.05, 0],
+   "lado": 57,
+   "sube": 1,
+   "lejos": 1.75,
+   "lente": 26
+  },
+  "vuelta": {
+   "a": [0.2, 1.2, 0.05],
+   "lado": 28,
+   "sube": 4,
+   "lejos": 4.0,
+   "lente": 34,
+   "apertura": 0.08
+  }
+ },
+ "planos": [
+  {
+   "id": "llega",
+   "dura": 3.0,
+   "camara": "llegada",
+   "mueve": [
+    {"mueve": "dron", "desde": 48, "alto": 7.5, "curva": 75, "ladea": 13, "tarda": 2.85, "ritmo": "llega"}
+   ],
+   "acciones": [
+    {
+     "quien": "tila",
+     "t": -0.6,
+     "anda_desde": [-3.35, 0.55],
+     "anda_hasta": [-0.52, 0.12],
+     "dura": 3.3,
+     "pasos": 10
+    },
+    {"quien": "tila", "t": 2.0, "mira": "bolo"},
+    {"quien": "tila", "t": 2.85, "pose": "reposo"},
+    {"quien": "bolo", "t": 2.55, "mira": "tila"},
+    {"quien": "bolo", "t": 2.8, "animo": "sorpresa"},
+    {"quien": "bolo", "t": 2.85, "pose": "pillado"},
+    {"quien": "bolo", "t": 2.88, "bota": 0.05}
+   ],
+   "efectos": [
+    {"t": 0.9, "kit": "whoosh-slow-hard", "volumen": -15}
+   ]
+  },
+  {
+   "id": "pregunta",
+   "habla": "tila",
+   "voz": "t1",
+   "texto": "¿Ha visto al yeti?",
+   "antes": 0.3,
+   "despues": 0.75,
+   "camara": "tila",
+   "mueve": [
+    {"mueve": "grua", "hacia": "bolo_grande", "t": 0.75, "tarda": 1.0}
+   ],
+   "acciones": [
+    {"quien": "tila", "t": 0.05, "pose": "pregunta"},
+    {"quien": "bolo", "t": 0.7, "animo": "culpa"},
+    {"quien": "bolo", "t": 1.25, "mira": "izquierda"},
+    {"quien": "bolo", "t": 1.25, "pose": "silba"},
+    {"quien": "bolo", "t": 1.6, "mira": "derecha"},
+    {"quien": "bolo", "t": 1.9, "mira": "arriba"}
+   ]
+  },
+  {
+   "id": "ensena",
+   "habla": "tila",
+   "voz": "t2",
+   "texto": "Es este.",
+   "antes": 0.7,
+   "despues": 1.45,
+   "camara": "por_delante",
+   "mueve": [
+    {"mueve": "orbita", "grados": 92, "t": 0.25, "tarda": 1.5},
+    {"mueve": "acercar", "hacia": "foto", "t": 0.75, "tarda": 1.25}
+   ],
+   "acciones": [
+    {"quien": "tila", "t": -0.15, "pose": "busca", "tarda": 0.34},
+    {"quien": "tila", "t": -0.15, "mira": "abajo"},
+    {"quien": "tila", "t": 0.28, "pose": "foto"},
+    {"quien": "tila", "t": 0.4, "mira": "bolo"},
+    {"quien": "tila", "t": 0.6, "animo": "orgullo"},
+    {"quien": "bolo", "t": 0.75, "mira": "tila.foto"},
+    {"quien": "bolo", "t": 1.1, "pose": "asoma", "tarda": 0.7}
+   ],
+   "efectos": [
+    {"t": 0, "kit": "foley-fabric-slide", "volumen": -16},
+    {"t": 0.42, "kit": "foley-paper-touch", "volumen": -13},
+    {"t": 0.5, "kit": "whoosh-slow-soft", "volumen": -20}
+   ]
+  },
+  {
+   "id": "calla",
+   "dura": 1.3,
+   "camara": "bolo_cara",
+   "mueve": [
+    {"mueve": "acercar", "fuerza": 0.1}
+   ],
+   "acciones": [
+    {"quien": "bolo", "t": 0.08, "parpadea": true},
+    {"quien": "bolo", "t": 0.3, "parpado": 0.42, "tarda": 0.3},
+    {"quien": "bolo", "t": 0.55, "gesto": 0.5},
+    {"quien": "bolo", "t": 0.8, "mira": "tila"},
+    {"quien": "bolo", "t": 1.08, "parpado": 0, "tarda": 0.12},
+    {"quien": "tila", "t": 0.1, "pose": "duda", "tarda": 0.5}
+   ]
+  },
+  {
+   "id": "salta",
+   "habla": "bolo",
+   "voz": "06",
+   "texto": "¡Pero si salgo con los ojos cerrados!",
+   "antes": 0.42,
+   "despues": 0.05,
+   "camara": "grito",
+   "mueve": [
+    {"mueve": "golpe", "fuerza": 0.14, "t": 0.5},
+    {"mueve": "temblor", "t": 0.52, "fuerza": 0.6},
+    {"mueve": "espiral", "vueltas": 0.09, "sube": 13, "cierra": 1.06, "t": 0.9},
+    {"mueve": "alejar", "fuerza": 0.3, "t": 1.95, "tarda": 0.45}
+   ],
+   "acciones": [
+    {"quien": "bolo", "t": 0, "gesto": 0},
+    {"quien": "bolo", "t": 0, "pose": "coge", "tarda": 0.36},
+    {"quien": "bolo", "t": 0.02, "parpado": 0.75, "tarda": 0.15},
+    {"quien": "bolo", "t": 0.0, "animo": "enfado"},
+    {"quien": "bolo", "t": 0.42, "pose": "grita", "tarda": 0.36},
+    {"quien": "bolo", "t": 0.42, "animo": "grito", "tarda": 0.12},
+    {"quien": "bolo", "t": 0.42, "parpado": 0, "tarda": 0.08},
+    {"quien": "bolo", "t": 0.44, "abre": 1.22},
+    {"quien": "bolo", "t": 0.46, "bota": 0.1},
+    {"quien": "bolo", "t": 1.3, "mira": "tila.foto"},
+    {"quien": "bolo", "t": 1.62, "mira": "tila"},
+    {"quien": "bolo", "t": 2.2, "pose": "indignado", "tarda": 0.4},
+    {"quien": "bolo", "t": 2.28, "bota": 0.12},
+    {"quien": "tila", "t": 0.5, "animo": "sorpresa"},
+    {"quien": "tila", "t": 1.7, "animo": "normal"}
+   ],
+   "efectos": [
+    {"t": 0.02, "kit": "foley-fabric-slide", "volumen": -20},
+    {"t": 0.46, "kit": "whoosh-fast-hard", "volumen": -13},
+    {"t": 0.8, "kit": "impact-medium-soft", "volumen": -17},
+    {"t": 2.62, "kit": "impact-medium-soft", "volumen": -16}
+   ],
+   "grita": 1
+  },
+  {
+   "id": "salgo",
+   "habla": "tila",
+   "voz": "07",
+   "texto": "¿Salgo?",
+   "antes": 0.5,
+   "despues": 2.85,
+   "camara": "tila_cara",
+   "mueve": [
+    {"mueve": "acercar", "fuerza": 0.05, "tarda": 1.3},
+    {"mueve": "acercar", "hacia": "vuelta", "t": 1.48, "tarda": 0.5},
+    {"mueve": "tiempo_bala", "grados": -80, "sube": 7, "abre": 0.06, "t": 1.52, "tarda": 2.75}
+   ],
+   "para": {
+    "t": 1.62,
+    "dura": 2.45,
+    "libres": ["tila"]
+   },
+   "acciones": [
+    {"quien": "tila", "t": 0.02, "parpado": 1, "tarda": 0.16},
+    {"quien": "tila", "t": 0.27, "parpado": 0.12, "tarda": 0.2},
+    {"quien": "tila", "t": 0.3, "animo": "duda"},
+    {"quien": "tila", "t": 0.55, "gesto": 0.55, "tarda": 0.25},
+    {"quien": "tila", "t": 1.15, "gesto": -0.25, "tarda": 0.3},
+    {"quien": "bolo", "t": 0.32, "abre": 1, "tarda": 0.3},
+    {"quien": "bolo", "t": 0.32, "animo": "culpa"},
+    {"quien": "bolo", "t": 1.32, "animo": "sorpresa"},
+    {"quien": "bolo", "t": 1.34, "pose": "helado", "tarda": 0.3},
+    {"quien": "bolo", "t": 1.36, "abre": 1.2},
+    {"quien": "bolo", "t": 1.45, "bota": 0.26},
+    {"quien": "tila", "t": 1.87, "mira": "camara", "tarda": 0.14},
+    {"quien": "tila", "t": 2.07, "parpado": 0.42, "tarda": 0.4},
+    {"quien": "tila", "t": 2.72, "parpadea": true},
+    {"quien": "tila", "t": 3.07, "gesto": 0.5, "tarda": 0.4},
+    {"quien": "tila", "t": 3.62, "mira": "bolo"},
+    {"quien": "tila", "t": 3.62, "parpado": 0},
+    {"quien": "tila", "t": 3.72, "gesto": 0}
+   ],
+   "efectos": [
+    {"t": 1.62, "kit": "boom-drop-medium", "volumen": -12},
+    {"t": 4.07, "kit": "riser-1s-soft", "volumen": -18},
+    {"t": 4.24, "kit": "impact-medium-soft", "volumen": -14}
+   ]
+  },
+  {
+   "id": "sale",
+   "habla": "bolo",
+   "voz": "08",
+   "texto": "Sale. Él. Que sale él.",
+   "antes": 1.5,
+   "despues": 1.95,
+   "camara": "bolo",
+   "mueve": [
+    {"mueve": "vertigo", "lente": 54, "t": 0.05, "tarda": 1.25},
+    {"mueve": "acercar", "fuerza": 0.1, "t": 1.6, "tarda": 4.0}
+   ],
+   "acciones": [
+    {"quien": "bolo", "t": 0.1, "abre": 1, "tarda": 0.3},
+    {"quien": "bolo", "t": 0.15, "mira": "suelo"},
+    {"quien": "bolo", "t": 0.3, "pose": "encoge", "tarda": 0.75},
+    {"quien": "bolo", "t": 0.45, "animo": "culpa"},
+    {"quien": "bolo", "t": 0.75, "mira": "izquierda"},
+    {"quien": "bolo", "t": 1.1, "mira": "derecha"},
+    {"quien": "bolo", "t": 1.42, "mira": "tila"},
+    {"quien": "bolo", "t": 1.86, "mira": "abajo"},
+    {"quien": "bolo", "t": 1.9, "traga": true},
+    {"quien": "bolo", "t": 2.1, "mira": "tila.foto"},
+    {"quien": "bolo", "t": 2.12, "pose": "apunta", "tarda": 0.36},
+    {"quien": "bolo", "t": 2.55, "mira": "tila"},
+    {"quien": "bolo", "t": 2.62, "traga": true},
+    {"quien": "bolo", "t": 2.95, "animo": "duda"},
+    {"quien": "bolo", "t": 3.4, "mira": "tila.foto"},
+    {"quien": "bolo", "t": 3.68, "mira": "tila"},
+    {"quien": "bolo", "t": 3.92, "pose": "disimula", "tarda": 0.6},
+    {"quien": "bolo", "t": 3.98, "animo": "alegre"},
+    {
+     "quien": "bolo",
+     "t": 4.02,
+     "mira": [0.5, 0.3]
+    },
+    {"quien": "bolo", "t": 4.6, "mira": "tila"},
+    {"quien": "bolo", "t": 4.65, "parpado": 0.3, "tarda": 0.3},
+    {"quien": "bolo", "t": 5.0, "parpadea": true},
+    {"quien": "bolo", "t": 5.05, "gesto": 0.4}
+   ],
+   "efectos": [
+    {"t": 0.05, "kit": "reverse-whoosh-medium-soft", "volumen": -18},
+    {"t": 2.12, "kit": "foley-fabric-touch", "volumen": -20},
+    {"t": 3.92, "kit": "foley-fabric-touch", "volumen": -20}
+   ]
+  }
+ ]
+}

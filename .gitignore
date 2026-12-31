@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+venv/
+salida/
+modelos-voz/
+*.onnx
+externos/
+estilo-3d/*_fotogramas/
+estilo-3d/*.mp4
+estilo-3d/hoja.jpg

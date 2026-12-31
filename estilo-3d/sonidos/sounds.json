@@ -1,0 +1,115 @@
+{
+ "licencia": "CC0",
+ "sounds": [
+  {
+   "id": "whoosh-fast-hard",
+   "file": "whoosh-fast-hard.wav",
+   "name": "Whoosh, fast and hard",
+   "sync": {
+    "at": 0.092,
+    "meets": "move-peak",
+    "how": "Ease-in-out: put the sync point at the middle of the move. Ease-out (fast start, slowing to a stop): about a quarter of the way in. Ease-in (slow start, fast exit): about three quarters of the way in."
+   },
+   "duration": 0.252
+  },
+  {
+   "id": "whoosh-slow-hard",
+   "file": "whoosh-slow-hard.wav",
+   "name": "Whoosh, slow and hard",
+   "sync": {
+    "at": 0.403,
+    "meets": "move-peak",
+    "how": "Ease-in-out: put the sync point at the middle of the move. Ease-out (fast start, slowing to a stop): about a quarter of the way in. Ease-in (slow start, fast exit): about three quarters of the way in."
+   },
+   "duration": 1.016
+  },
+  {
+   "id": "whoosh-slow-soft",
+   "file": "whoosh-slow-soft.wav",
+   "name": "Whoosh, slow and soft",
+   "sync": {
+    "at": 0.452,
+    "meets": "move-peak",
+    "how": "Ease-in-out: put the sync point at the middle of the move. Ease-out (fast start, slowing to a stop): about a quarter of the way in. Ease-in (slow start, fast exit): about three quarters of the way in."
+   },
+   "duration": 1.049
+  },
+  {
+   "id": "reverse-whoosh-medium-soft",
+   "file": "reverse-whoosh-medium-soft.wav",
+   "name": "Reverse whoosh, medium and soft",
+   "sync": {
+    "at": 0.679,
+    "meets": "arrival",
+    "how": "Place it so its end (the sync point) lands on the moment of collapse, the cut or the hit: start = that moment − sync.at."
+   },
+   "duration": 0.861
+  },
+  {
+   "id": "riser-1s-soft",
+   "file": "riser-1s-soft.wav",
+   "name": "Riser, 1 s, soft",
+   "sync": {
+    "at": 0.982,
+    "meets": "arrival",
+    "how": "Place it so its end (the sync point) lands on the reveal: start = reveal − sync.at."
+   },
+   "duration": 1.19
+  },
+  {
+   "id": "impact-medium-soft",
+   "file": "impact-medium-soft.wav",
+   "name": "Impact, medium, on a soft surface",
+   "sync": {
+    "at": 0.013,
+    "meets": "instant",
+    "how": "Put the sync point (the moment of contact) exactly where the thing lands: usually the last frame of its move, or the first frame it's at rest."
+   },
+   "duration": 0.21
+  },
+  {
+   "id": "boom-drop-medium",
+   "file": "boom-drop-medium.wav",
+   "name": "Boom drop, medium",
+   "sync": {
+    "at": 0.052,
+    "meets": "instant",
+    "how": "Sync point on the frame of the reveal or the landing (it's at the very start). Leave the tail to ring out: the hall is part of it."
+   },
+   "duration": 3.441
+  },
+  {
+   "id": "foley-fabric-slide",
+   "file": "foley-fabric-slide.wav",
+   "name": "Fabric slide",
+   "sync": {
+    "at": 0.006,
+    "meets": "action-start",
+    "how": "Start it with the move; its level follows a natural speed curve (fastest in the middle), so it suits an ease-in-out move of about the same length."
+   },
+   "duration": 0.44
+  },
+  {
+   "id": "foley-fabric-touch",
+   "file": "foley-fabric-touch.wav",
+   "name": "Fabric touch",
+   "sync": {
+    "at": 0.022,
+    "meets": "instant",
+    "how": "Sync point on the frame of contact."
+   },
+   "duration": 0.265
+  },
+  {
+   "id": "foley-paper-touch",
+   "file": "foley-paper-touch.wav",
+   "name": "Paper touch",
+   "sync": {
+    "at": 0.022,
+    "meets": "instant",
+    "how": "Sync point on the frame of contact."
+   },
+   "duration": 0.31
+  }
+ ]
+}

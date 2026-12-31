@@ -1,0 +1,119 @@
+# Dibujos animados por código
+
+![La foto del yeti](ejemplos/yeti/muestra.gif)
+
+Haz una escena de dibujos animados en tu ordenador con Python. Cada personaje es un dibujo suelto; el código le pone ojos y boca, le hace hablar, mirar, andar y cambiar de postura. El guion es un archivo de texto.
+
+No usa ningún modelo de generación de vídeo, ni tarjeta gráfica, ni claves.
+
+## Pruébalo
+
+Necesitas [Python](https://www.python.org/downloads/) 3.10 o más nuevo y unos 2 GB de memoria libre. Ffmpeg se instala solo.
+
+Descarga el repositorio (botón verde **Code**, **Download ZIP**), descomprímelo y abre una terminal dentro de la carpeta.
+
+**Windows**
+
+```
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python anima.py video
+```
+
+**Mac y Linux**
+
+```
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python anima.py video
+```
+
+El vídeo queda en `salida/video.mp4`. El ejemplo dura un minuto y tarda alrededor de media hora en un PC normal. Si vas justo de memoria, añade `--procesos 1`.
+
+## Qué hay dentro
+
+```
+anima.py                 las órdenes
+intermedios.py           opcional: dibujos entre dos posturas, con RIFE
+medidor.py               opcional: comprueba que se mueve bien
+munecos/                 el motor
+  personaje.py             coloca y deforma el dibujo
+  cara.py                  ojos, párpados, cejas y boca
+  labios.py                qué boca toca en cada momento
+  piernas.py               andar sin resbalar
+  camara.py                encuadres y movimientos
+  camara3d.py              perspectiva de verdad, sin gráfica
+  luz.py                   sombras y contraluz
+  estilos/                 seis aspectos distintos para la misma escena
+  remate.py                visor de cámara y portada de revista
+  sonido.py                efectos, música y mezcla
+  escena.py                lee el guion y dibuja cada instante
+ejemplos/yeti/
+  escena.json              el guion: planos, frases y acciones
+  personajes/*.json        las medidas de cada muñeco
+  dibujos/*.png            los dibujos
+  voces/*.wav              las frases
+estilo-3d/               aparte: los mismos personajes en 3D, también por código
+```
+
+## Haz la tuya
+
+1. [Tu personaje y tu decorado](docs/1-PERSONAJE.md): qué dibujos hacen falta y cómo pedírselos a una IA de imagen.
+2. [Tu guion](docs/2-GUION.md): todo lo que puedes escribir en `escena.json`.
+3. [Las voces](docs/3-VOCES.md): grabarte tú, una opción gratuita y las de pago.
+4. [Que una IA te escriba la escena](docs/4-PIDESELO-A-UNA-IA.md): el texto que hay que pegarle.
+5. [Fallos típicos y su arreglo](docs/5-FALLOS.md).
+6. [La cámara](docs/6-CAMARA.md): cada movimiento, con su palabra.
+7. [Los estilos](docs/7-ESTILOS.md): el mismo guion en papel, tebeo, sombras, videojuego, acuarela o bordado.
+8. [La misma escena en 3D](estilo-3d/README.md): cámara que da vueltas y vuela. Va aparte y tarda bastante más.
+
+La forma más rápida de empezar es copiar `ejemplos/yeti` con otro nombre y cambiar las frases.
+
+```
+python anima.py comprueba mi-escena/escena.json    revisa el guion y enseña los tiempos
+python anima.py hoja mi-escena/escena.json         una lámina con fotogramas de cada plano
+python anima.py foto 12.5 mi-escena/escena.json    un solo fotograma
+python anima.py video mi-escena/escena.json        el vídeo
+```
+
+Mira siempre la hoja antes de hacer el vídeo.
+
+## Qué es gratis y qué no
+
+- **El motor es gratis** y funciona en tu PC.
+- **Los dibujos del ejemplo** los hizo un modelo de imagen en local. No se paga por dibujo, pero ese modelo sí necesita una tarjeta gráfica. También valen dibujos hechos a mano o con cualquier otro programa.
+- **El código se escribió con ayuda de una IA de pago.** Para usarlo no te hace falta.
+- **Las voces** tienen opción gratuita. Las de pago suenan mejor.
+
+## Límites
+
+- Cada postura distinta es un dibujo nuevo. El código no se inventa manos ni gira a un personaje de frente a perfil.
+- Las piernas que andan son sencillas y se ven de lado. Los personajes con pelo o falda hasta el suelo no las necesitan.
+- La boca sigue el texto y el volumen de la voz. Queda bien en dibujos; no es una captura facial.
+- El vídeo sale en 1920x1080.
+- La nieve y las huellas están pensadas para este ejemplo. Con `"nieve": 0` deja de nevar.
+
+## En qué nos hemos apoyado
+
+| Proyecto | Autor | Licencia | Para qué |
+|---|---|---|---|
+| [Practical-RIFE](https://github.com/hzwer/Practical-RIFE) | hzwer | MIT | Dibujos entre dos posturas. Opcional, `intermedios.py` lo descarga |
+| [claude-2D-animation](https://github.com/sanskarprajapati/claude-2D-animation) | sanskarprajapati | MIT | Consejos de actuación y el medidor de movimiento. Opcional, `medidor.py` lo descarga |
+| [FLUX 3 Image Klein](https://huggingface.co/black-forest-labs/flux-3-image-klein) | Black Forest Labs | [FLUX Kommunity](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy/blob/main/LICENSE.md) | Los dibujos del ejemplo |
+| [Piper](https://github.com/OHF-Voice/piper1-gpl) | Open Home Foundation | GPL 3 | Voces gratuitas. Opcional |
+| [sfx-kit](https://github.com/wyzowl/sfx-kit) | wyzowl | CC0 | Efectos de sonido del ejemplo |
+| [Anton](https://fonts.google.com/specimen/Anton) | Vernon Adams y otros | SIL OFL 1.1 | La letra de la portada |
+| [Bangers](https://fonts.google.com/specimen/Bangers) | The Bangers Project Authors | SIL OFL 1.1 | La letra del tebeo |
+| [three.js](https://threejs.org) | mrdoob y otros | MIT | La versión en 3D |
+| [OpenCV](https://opencv.org) y [NumPy](https://numpy.org) | sus comunidades | Apache 2.0 y BSD | Deformar, pintar y calcular |
+| [FFmpeg](https://ffmpeg.org), con [imageio-ffmpeg](https://github.com/imageio/imageio-ffmpeg) | sus comunidades | GPL y BSD | Guardar el vídeo |
+
+De estos proyectos solo van incluidos aquí three.js, los sonidos de sfx-kit y las letras Anton y Bangers, con su licencia. El resto se descarga de su página. La guía de actuación de claude-2D-animation merece la pena entera.
+
+## Licencia
+
+Código MIT. Los dibujos y las voces, en [LICENCIAS.md](LICENCIAS.md).
+
+Hecho por David, de [IA Que Trabaja](https://iaquetrabaja.com).
