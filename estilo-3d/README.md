@@ -4,6 +4,8 @@ Los mismos personajes y el mismo guion en texto, pero con cámara de verdad: da 
 
 Todo se dibuja con código, con [three.js](https://threejs.org/). No hay modelos descargados ni vídeo hecho con IA, y no hace falta tarjeta gráfica.
 
+Si es tu primera vez, empieza por [un personaje en 3D, desde cero](../docs/8-3D-DESDE-CERO.md): es más corto y tarda mucho menos.
+
 ## Hacer el vídeo
 
 Dentro del entorno que ya creaste para el resto del repositorio:
@@ -110,7 +112,8 @@ anima3d.py      las órdenes
 escena.json     el guion
 escena.html     monta la escena en el navegador
 sonido3d.py     voces, pasos, efectos y música
-personajes/     tila.js y bolo.js
+primera.json    una escena de 6 segundos con un solo personaje
+personajes/     copo.js (el fácil, comentado), tila.js y bolo.js
 motor/          camara.js, guion.js, pelo.js, cara.js, telas.js, mundo.js...
 ```
 

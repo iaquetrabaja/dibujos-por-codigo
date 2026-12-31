@@ -52,7 +52,29 @@ cd estilo-3d
 python anima3d.py escena.json
 ```
 
-Las voces de estos vídeos son de pago. Al hacerlos tú suenan las gratuitas, que vienen incluidas, así que cambian la voz y algún tiempo.
+### 4. Tu primer personaje en 3D
+
+[![Copo en cuatro pasos](docs/imagenes/3d-pasos.jpg)](docs/8-3D-DESDE-CERO.md)
+
+[Paso a paso](docs/8-3D-DESDE-CERO.md) · [El personaje, comentado](estilo-3d/personajes/copo.js) · [El guion](estilo-3d/primera.json)
+
+Con lo instalado en el ejemplo anterior y desde la misma carpeta, `estilo-3d`:
+
+```
+python anima3d.py primera.json --hoja 12
+```
+
+### 5. Los movimientos de cámara
+
+[![Doce movimientos de cámara](docs/imagenes/camara.jpg)](docs/6-CAMARA.md)
+
+[Para qué sirve cada uno](docs/6-CAMARA.md) · [El guion](ejemplos/yeti/camara.json)
+
+```
+python anima.py hoja ejemplos/yeti/camara.json --por-plano 3
+```
+
+Las voces de los vídeos de `muestras/` son de pago. Al hacerlos tú suenan las gratuitas, que vienen incluidas, así que cambian la voz y algún tiempo.
 
 ## Pruébalo
 
@@ -102,6 +124,7 @@ muestras/                los vídeos de arriba
 ejemplos/yeti/
   escena.json              el guion: planos, frases y acciones
   corta.json               8 segundos, para probar rápido
+  camara.json              un plano por cada movimiento de cámara
   personajes/*.json        las medidas de cada muñeco
   dibujos/*.png            los dibujos
   voces/*.wav              las frases
@@ -117,7 +140,8 @@ estilo-3d/               aparte: los mismos personajes en 3D, también por códi
 5. [Fallos típicos y su arreglo](docs/5-FALLOS.md).
 6. [La cámara](docs/6-CAMARA.md): cada movimiento, con su palabra.
 7. [Los estilos](docs/7-ESTILOS.md): el mismo guion en papel, tebeo, sombras, videojuego, acuarela o bordado.
-8. [La misma escena en 3D](estilo-3d/README.md): cámara que da vueltas y vuela. Va aparte y tarda bastante más.
+8. [Un personaje en 3D, desde cero](docs/8-3D-DESDE-CERO.md): con bolas y tubos, sin saber modelar.
+9. [La escena del yeti en 3D](estilo-3d/README.md): cámara que da vueltas y vuela. Va aparte y tarda bastante más.
 
 La forma más rápida de empezar es copiar `ejemplos/yeti` con otro nombre y cambiar las frases.
 

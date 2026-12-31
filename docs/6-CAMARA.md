@@ -6,6 +6,14 @@ Cada movimiento se pide con una palabra, en el `mueve` del plano:
 { "id": "grito", "camara": "general", "mueve": { "mueve": "golpe", "t": 1.0, "hacia": "cara" } }
 ```
 
+![Los doce movimientos, con el principio, la mitad y el final de cada uno](imagenes/camara.jpg)
+
+Son tres momentos de cada movimiento, sacados de [camara.json](../ejemplos/yeti/camara.json). Para verlos moverse:
+
+```
+python anima.py video ejemplos/yeti/camara.json
+```
+
 Se pueden juntar varios en una lista. `t` es el segundo del plano en que empieza y `tarda`, lo que dura.
 
 | Palabra | Qué hace | Cuándo |

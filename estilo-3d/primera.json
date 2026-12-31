@@ -1,0 +1,38 @@
+{
+ "titulo": "Mi primer personaje en 3D",
+ "fps": 24,
+ "personajes": {
+  "copo": { "archivo": "copo", "x": 0, "z": 0, "giro": 0, "pose": "reposo", "mira": "izquierda", "animo": "normal", "peso": 1.4, "pisa": [0.15], "huella": [0.11, 0.17, 0.05] }
+ },
+ "encuadres": {
+  "entero": { "a": [0, 0.86, 0], "lado": 16, "sube": 6, "lejos": 3.9, "lente": 32 },
+  "cara": { "a": "copo.cara", "mueve": [0, -0.11, 0], "lado": -14, "sube": 2, "lejos": 2.75, "lente": 28 }
+ },
+ "planos": [
+  {
+   "id": "hola", "habla": "copo", "voz": "copo", "texto": "¡Hola! Estoy hecho de bolas y números.",
+   "antes": 0.8, "despues": 0.2,
+   "camara": "entero",
+   "mueve": { "mueve": "orbita", "grados": -26 },
+   "acciones": [
+    { "quien": "copo", "t": 0.3, "mira": "camara" },
+    { "quien": "copo", "t": 0.35, "animo": "alegre" },
+    { "quien": "copo", "t": 0.45, "pose": "saluda" },
+    { "quien": "copo", "t": 1.5, "pose": "explica" }
+   ]
+  },
+  {
+   "id": "se_mira", "dura": 2.6,
+   "camara": "cara",
+   "mueve": { "mueve": "acercar", "fuerza": 0.04 },
+   "acciones": [
+    { "quien": "copo", "t": 0.1, "mira": "abajo" },
+    { "quien": "copo", "t": 0.1, "pose": "se_mira" },
+    { "quien": "copo", "t": 0.9, "animo": "duda" },
+    { "quien": "copo", "t": 1.4, "mira": "camara" },
+    { "quien": "copo", "t": 1.6, "animo": "orgullo" },
+    { "quien": "copo", "t": 1.9, "parpadea": true }
+   ]
+  }
+ ]
+}
