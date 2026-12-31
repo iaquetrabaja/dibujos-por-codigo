@@ -100,7 +100,7 @@ pip install -r requirements.txt
 python anima.py video
 ```
 
-El vídeo queda en `salida/video.mp4`. El ejemplo dura un minuto y tarda alrededor de media hora en un PC normal. Si vas justo de memoria, añade `--procesos 1`.
+El vídeo queda en `salida/video.mp4`. El ejemplo dura un minuto y tarda bastante más en hacerse. Para probar rápido, empieza por el guion corto: `python anima.py video ejemplos/yeti/corta.json`. Si vas justo de memoria, añade `--procesos 1`.
 
 ## Qué hay dentro
 
