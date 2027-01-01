@@ -2,14 +2,14 @@
 
 | Qué | Licencia | Qué puedes hacer |
 |---|---|---|
-| El código (`anima.py`, `munecos/`, `estilo-3d/`) | [MIT](LICENSE) | Usarlo, cambiarlo y venderlo. Conserva el aviso de la licencia. |
+| El código (`anima.py`, `munecos/`, `estilo-3d/`, `ejemplos/panadero/`) | [MIT](LICENSE) | Usarlo, cambiarlo y venderlo. Conserva el aviso de la licencia. |
 | Guiones, dibujos y voces de los ejemplos (`ejemplos/yeti/`, `estilo-3d/voces/`) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es), hasta donde haya derechos sobre ellos | Usarlos también en proyectos comerciales, citando este repositorio. |
 | Efectos de sonido y música que fabrica el código (`munecos/sonido.py`) | MIT | Lo mismo que con el código. |
 | Efectos en archivo (`ejemplos/yeti/sonidos/`: todos los `.wav` y `viento.mp3`) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es), menos `achis.wav`, que es una voz de Piper | Lo que quieras, sin citar. |
 | Música (`puntillas.mp3` y `travesura.mp3`) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). La hemos compuesto por código, sin muestras de nadie | Usarla citando este repositorio. |
 | three.js (`estilo-3d/motor/three.module.min.js`) | [MIT](estilo-3d/motor/LICENCIA-three.txt) | Lo mismo que con el código. |
 | Efectos del 3D (`estilo-3d/sonidos/`) | [CC0](estilo-3d/sonidos/LICENSE), de sfx-kit | Lo que quieras, sin citar. |
-| Letras Anton y Bangers (`munecos/letra/`) | SIL OFL 1.1: [Anton](munecos/letra/OFL.txt), [Bangers](munecos/letra/Bangers-OFL.txt) | Usarlas y repartirlas con su licencia. No venderlas sueltas. |
+| Letras Anton y Bangers (`munecos/letra/`, `ejemplos/panadero/`) | SIL OFL 1.1: [Anton](munecos/letra/OFL.txt), [Bangers](munecos/letra/Bangers-OFL.txt) | Usarlas y repartirlas con su licencia. No venderlas sueltas. |
 
 ## De dónde salen los dibujos
 

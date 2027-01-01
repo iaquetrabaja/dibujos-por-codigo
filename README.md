@@ -74,6 +74,20 @@ python anima3d.py primera.json --hoja 12
 python anima.py hoja ejemplos/yeti/camara.json --por-plano 3
 ```
 
+### 6. Una pelea de anime, todo curvas
+
+[![El panadero contra el monstruo de cajas](muestras/panadero.gif)](muestras/panadero.mp4)
+
+[Ver el vídeo](muestras/panadero.mp4) · [Cómo se hace y cómo se cambia](ejemplos/panadero/README.md)
+
+Aquí no hay dibujos de ninguna IA de imagen: cada línea, el fuego y el humo los pinta el código. Va en vertical y sin sonido.
+
+```
+cd ejemplos/panadero
+pip install -r requirements.txt
+python pelea.py video
+```
+
 Las voces de los vídeos de `muestras/` son de pago. Al hacerlos tú suenan las gratuitas, que vienen incluidas, así que cambian la voz y algún tiempo.
 
 ## Pruébalo
@@ -128,6 +142,7 @@ ejemplos/yeti/
   personajes/*.json        las medidas de cada muñeco
   dibujos/*.png            los dibujos
   voces/*.wav              las frases
+ejemplos/panadero/       aparte: la pelea de anime, dibujada entera con curvas
 estilo-3d/               aparte: los mismos personajes en 3D, también por código
 ```
 
@@ -181,6 +196,7 @@ Mira siempre la hoja antes de hacer el vídeo.
 | [Anton](https://fonts.google.com/specimen/Anton) | Vernon Adams y otros | SIL OFL 1.1 | La letra de la portada |
 | [Bangers](https://fonts.google.com/specimen/Bangers) | The Bangers Project Authors | SIL OFL 1.1 | La letra del tebeo |
 | [three.js](https://threejs.org) | mrdoob y otros | MIT | La versión en 3D |
+| [skia-python](https://github.com/kyamagu/skia-python) | Kota Yamaguchi y otros | BSD | Las curvas de la pelea del panadero |
 | [OpenCV](https://opencv.org) y [NumPy](https://numpy.org) | sus comunidades | Apache 2.0 y BSD | Deformar, pintar y calcular |
 | [FFmpeg](https://ffmpeg.org), con [imageio-ffmpeg](https://github.com/imageio/imageio-ffmpeg) | sus comunidades | GPL y BSD | Guardar el vídeo |
 
