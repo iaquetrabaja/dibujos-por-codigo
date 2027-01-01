@@ -45,7 +45,7 @@ def _graba_trozo(encargo):
     archivo, modo, desde, hasta, destino, ancho_final = encargo
     cv2.setNumThreads(1)
     escena = abre(archivo, modo)
-    ancho, alto = escena.tamano
+    ancho, alto = getattr(escena, "salida", escena.tamano)   # el estilo pixel dibuja en pequeño y entrega en grande
     reduce = ["-vf", f"scale={ancho_final}:-2"] if ancho_final else []
     proceso = ffmpeg("-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{ancho}x{alto}", "-r", escena.fps, "-i", "-", *reduce,
                      "-c:v", "libx264", "-preset", "medium", "-crf", 16, "-pix_fmt", "yuv420p", "-f", "mp4", f"{destino}.parte",
