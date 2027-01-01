@@ -11,7 +11,7 @@
   "sonidos/paso_4.wav"
  ],
  "volumen_pasos": -19,
- "sonido_viento": "sonidos/viento.wav",
+ "sonido_viento": "sonidos/viento.mp3",
  "musica": false,
  "decorado": [
   {
