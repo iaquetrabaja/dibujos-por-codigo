@@ -113,6 +113,7 @@ escena.json     el guion
 escena.html     monta la escena en el navegador
 sonido3d.py     voces, pasos, efectos y música
 primera.json    una escena de 6 segundos con un solo personaje
+luz.py, luz.html   una calle sin y con luz de tarde (docs/9-LUZ-DE-TARDE.md)
 personajes/     copo.js (el fácil, comentado), tila.js y bolo.js
 motor/          camara.js, guion.js, pelo.js, cara.js, telas.js, mundo.js...
 ```

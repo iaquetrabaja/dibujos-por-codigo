@@ -64,7 +64,17 @@ Con lo instalado en el ejemplo anterior y desde la misma carpeta, `estilo-3d`:
 python anima3d.py primera.json --hoja 12
 ```
 
-### 5. Los movimientos de cámara
+### 5. Luz de tarde
+
+[![La misma escena sin y con la luz](docs/imagenes/luz-antes-despues.jpg)](docs/9-LUZ-DE-TARDE.md)
+
+[Cómo se hace](docs/9-LUZ-DE-TARDE.md) · [El código](estilo-3d/motor/luz.js). Desde `estilo-3d`:
+
+```
+python luz.py --hoja
+```
+
+### 6. Los movimientos de cámara
 
 [![Doce movimientos de cámara](docs/imagenes/camara.jpg)](docs/6-CAMARA.md)
 
@@ -74,7 +84,7 @@ python anima3d.py primera.json --hoja 12
 python anima.py hoja ejemplos/yeti/camara.json --por-plano 3
 ```
 
-### 6. Una pelea de anime, todo curvas
+### 7. Una pelea de anime, todo curvas
 
 [![El panadero contra el monstruo de cajas](muestras/panadero.gif)](muestras/panadero.mp4)
 
@@ -157,6 +167,7 @@ estilo-3d/               aparte: los mismos personajes en 3D, también por códi
 7. [Los estilos](docs/7-ESTILOS.md): el mismo guion en papel, tebeo, sombras, videojuego, acuarela o bordado.
 8. [Un personaje en 3D, desde cero](docs/8-3D-DESDE-CERO.md): con bolas y tubos, sin saber modelar.
 9. [La escena del yeti en 3D](estilo-3d/README.md): cámara que da vueltas y vuela. Va aparte y tarda bastante más.
+10. [Luz de tarde](docs/9-LUZ-DE-TARDE.md): sombras de hojas y fondo desenfocado sobre cualquier escena en 3D.
 
 La forma más rápida de empezar es copiar `ejemplos/yeti` con otro nombre y cambiar las frases.
 
